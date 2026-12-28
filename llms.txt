@@ -5,6 +5,12 @@
 - [App Store](https://apps.apple.com/app/id6846382248)
 - [Sitemap](https://artemleonich.github.io/creatorstudio-support/sitemap.xml)
 
+## Preview of CreatorStudio 1.2.0 for iPhone
+
+Version 1.1.0 supports English and Russian. The following instructions are for version 1.2.0, which adds Traditional Chinese.
+- [Caption size](https://artemleonich.github.io/creatorstudio-support/support/#caption-size) — In the editor, open Captions. Use − and + next to Caption size to choose a size from 70% to 150%. Reset returns it to 100%. The project saves this setting and uses it for MP4 exports.
+- [Moving projects between iPhones](https://artemleonich.github.io/creatorstudio-support/support/#project-transfer) — In Projects, open the project menu and choose Save Project Archive → Save a copy to Files. Choose iCloud Drive, use a new file name and wait for the upload to finish. On the other iPhone, go to Projects → Import Project → Choose Archive. Select the .creatorstudio file and tap Open Copy. The two projects are independent. Save another copy to transfer later edits.
+
 ## Product and support
 
 - [English](https://artemleonich.github.io/creatorstudio-support/) — Record your iPhone screen with your voice, add a facecam reaction and turn one recording into a lesson and a short clip.
