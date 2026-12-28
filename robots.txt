@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /creatorstudio-support/
+Sitemap: https://artemleonich.github.io/creatorstudio-support/sitemap.xml
