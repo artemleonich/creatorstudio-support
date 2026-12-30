@@ -28,3 +28,14 @@ if (gallery) {
   });
   gallery.querySelector('.switch').hidden = false;
 }
+
+// Also let the owner open the packaged preview directly from Finder.
+if (location.protocol === 'file:') {
+  for (const link of document.links) {
+    const url = new URL(link.href);
+    if (url.protocol === 'file:' && url.pathname.endsWith('/')) {
+      url.pathname += 'index.html';
+      link.href = url.href;
+    }
+  }
+}

@@ -82,6 +82,20 @@ footer nav{gap:6px 23px;flex-wrap:wrap}
 .article{max-width:770px;margin:50px auto 75px}
 .article h1{font-size:clamp(2rem,4vw,3.5rem);margin-bottom:30px}
 .article h2{font-size:1.55rem;line-height:1.25;margin-top:36px}
+.topics{display:grid;margin-bottom:28px;border-block:1px solid var(--line);padding-block:9px}
+.topics a{display:flex;gap:.65rem;align-items:center;min-height:44px;padding-block:8px;font-weight:530;text-decoration:none;line-height:1.35}
+.topics a:before{content:"↓";flex-shrink:0}
+.topics a:hover{text-decoration:underline}
+.article h2:target{color:var(--lavender)}
+.langs summary[aria-label]{min-width:44px;justify-content:center;padding-inline:4px}
+header.wrap:has(.brand[aria-label]){gap:10px}
+.brand[aria-label]{flex-shrink:0;white-space:nowrap}
+.brand[aria-label]+nav>a{overflow-wrap:normal;text-wrap:balance}
+@media(max-width:470px){
+  .help-header .brand span{display:none}
+  .help-header .brand{width:44px}
+  .help-header .brand img{width:34px;height:34px}
+}
 .article p{font-size:1.11rem;line-height:1.72;margin:1.15em 0}
 .article a{display:inline-flex;align-items:center;min-height:44px;max-width:100%}
 @media(max-width:980px){
@@ -104,3 +118,93 @@ h1,:lang(de) h1,:lang(fr) h1,:lang(it) h1{font-size:clamp(2rem,10vw,3.45rem)}
 @media(max-width:390px){header nav{gap:10px}.brand{font-size:1rem}.brand img{width:28px;height:28px}.langs summary svg{display:none}.switch button{padding:4px 6px}.intro small{font-size:.78rem}}
 @media(max-width:355px){.brand{font-size:.94rem}header nav{font-size:.8rem}.wrap{width:92%}.intro small{font-size:.75rem}}
 @media(forced-colors:active){h1 span{color:CanvasText}.btn,.switch button{border:1px solid ButtonText}}
+
+/* Guide layouts use the existing palette, typography and mobile menu. */
+.fixture,.direct,.related,.endline,.crumb{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px}
+.fixture{color:var(--lavender);font-size:.91rem;font-weight:620;gap:6px 18px;margin-bottom:18px}
+.fixture span{display:inline-flex;align-items:center;gap:10px}
+.fixture span:before{content:"";height:6px;width:6px;border-radius:50%;background:currentColor}
+.crumb,.byline,.credit,figcaption,.endline{color:#c8bfd9;font-size:.9rem}
+.crumb{gap:10px;margin-bottom:22px}
+.crumb a,.direct a,.related a,.guide-links a{display:inline-flex;align-items:center;min-height:44px}
+.crumb a,.direct a,.related a,.walk a,.guidetip a{color:var(--lavender)}
+.crumb a:hover,.direct a:hover,.related a:hover,.walk a:hover,.guide-links a:hover,.guidetip a:hover{color:white}
+.intro .shipping{margin-top:6px}
+.gallery figcaption{text-align:center;width:100%;font-size:.82rem}
+.hero .intro .textlink{display:inline-flex;min-height:44px}
+.workshop,.facts,.walk,.guidetip,.endline{padding-block:clamp(32px,5vw,62px);border-bottom:1px solid var(--line)}
+.workshop h2,.facts h2,.lesson h2{font-size:clamp(1.55rem,3vw,2.25rem);letter-spacing:-.032em}
+.guide-links{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:28px 5%;counter-reset:chap}
+.guide-links>div{border-top:1px solid var(--line);padding-top:15px;counter-increment:chap}
+.guide-links>div:before{content:counter(chap,decimal-leading-zero);display:block;font:600 .9rem/1.6 ui-monospace,monospace;color:var(--lavender)}
+.guide-links a{font-size:clamp(1.18rem,2vw,1.48rem);font-weight:620;justify-content:space-between;width:100%;text-decoration:none;letter-spacing:-.025em;line-height:1.25;gap:.75rem;color:#eee5ff;padding:8px 0}
+.guide-links a span{color:var(--lavender);font-size:1.2em}
+.guide-links p,.facts p,.observation{max-width:70ch;margin-top:10px}
+.facts .byline{margin-bottom:26px}
+.credits a,.direct,.related{margin-top:1em}
+.lesson{max-width:1050px;padding:16px 0 50px}
+.lesson h1{font-size:clamp(2.12rem,5vw,4.2rem);line-height:1.06;letter-spacing:-.046em;max-width:26ch}
+.lesson .deck{margin:21px 0 34px;font-size:clamp(1.14rem,2.1vw,1.38rem);max-width:64ch;line-height:1.5}
+.recipe,.walk{display:grid;grid-template-columns:minmax(0,1fr) 30%;align-items:start;gap:clamp(32px,6vw,84px)}
+.recipe{padding:38px 0;border-block:1px solid var(--line)}
+.recipe.comparison{grid-template-columns:minmax(0,1fr) 46%;gap:4.4%}
+.recipe ol{padding:0;list-style:none;counter-reset:step;line-height:1.64;margin:1.4rem 0}
+.recipe li{padding:0 0 24px 48px;position:relative;counter-increment:step}
+.recipe li:before{content:counter(step);position:absolute;top:0;left:0;display:grid;place-items:center;font-size:.95rem;font-weight:660;width:32px;height:32px;border-radius:100%;background:#372753;color:#e1d4ff}
+.recipe li:last-child{padding-bottom:0}
+.recipe .aside{padding-left:18px;border-left:2px solid #9571db;margin-top:24px}
+.exhibit{text-align:center}
+.exhibit img,.walk video{border-radius:27px;width:100%;height:auto;display:block;box-shadow:0 0 0 1px #ffffff30,0 16px 32px #0004}
+.exhibit img{border-radius:13% / 6%}
+.exhibit figure a{display:block;border-radius:13% / 6%}
+.exhibit figcaption{padding-top:16px;font-size:.97rem}
+.duet{display:grid;grid-template-columns:1fr 1fr;gap:6%}
+.duet figcaption{font-variant-numeric:tabular-nums;font-size:1.16rem;font-weight:680;color:#ebdeff}
+.exhibit .credit{margin-top:12px;font-size:.86rem}
+.observation{text-align:left}
+.walk{grid-template-columns:30% minmax(0,1fr);align-items:center}
+.walk p,.guidetip p{margin:1rem 0;max-width:68ch}
+.endline{justify-content:space-between;padding-block:32px}
+.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(216px,100%),1fr));gap:12px 5%;line-height:1.42}
+.direct{font-size:.95rem}.article .direct{margin-top:22px}.article .endline{border-top:1px solid var(--line);margin-top:28px}
+:lang(zh) .lesson h1,:lang(ja) .lesson h1,:lang(ko) .lesson h1{line-height:1.28;letter-spacing:-.02em}
+:lang(ko){word-break:keep-all}
+@media(max-width:760px){
+ .guide-links,.recipe,.recipe.comparison,.walk{grid-template-columns:100%;gap:26px}
+ .guide-links{gap:20px}.recipe{padding-block:28px}.lesson{padding-top:0}.lesson .deck{margin:16px 0 24px}
+ .recipe:not(.comparison) .exhibit,.walk video{width:min(79%,298px);margin:auto}
+ .recipe.comparison .exhibit{max-width:510px;margin:auto}
+ .lesson .textlink{display:inline-flex;min-height:44px}
+ .intro .actions{column-gap:20px}.intro .textlink{font-size:.94rem}
+ .fixture{font-size:.81rem;gap:4px 12px}
+ .crumb{margin-bottom:16px}
+ .guide-links>div{padding-top:10px}
+ .gallery{gap:14px}.gallery figcaption{font-size:.81rem}
+ .endline{gap:18px}
+}
+@media(max-width:430px){.guide-links p,.lesson li,.recipe p,.walk p{font-size:1rem}.recipe li{padding-left:40px}.direct{gap:4px 15px}.duet{gap:5%}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+@media(scripting:enabled){.gallery .switch[hidden]{visibility:hidden;display:flex!important}}
+.gallery .glass,.exhibit img{aspect-ratio:660/1434}
+.walk video{aspect-ratio:9/16}
+.recipe li>p{margin-top:10px;font-size:.96em;color:#c8bfd9}
+.recipe li>p a,.cues summary{color:var(--lavender)}
+.cues{margin:14px 0 20px}
+.cues summary{cursor:pointer;padding:12px 0}
+.cues dl{margin:0}
+.cues dl>div{display:grid;grid-template-columns:5ch minmax(0,1fr);gap:16px;padding:8px 0;border-top:1px solid var(--line)}
+.cues dt{font-variant-numeric:tabular-nums;color:#c8bfd9}
+.cues dd{margin:0;overflow-wrap:anywhere}
+.lesson h1{text-wrap:balance}
+
+/* The figure uses the unmodified aspect ratio of a test recording. */
+.reaction-demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,30%);gap:1.4rem;align-items:start}
+.reaction-demo ol{margin:0;padding-inline-start:1.55rem}
+.reaction-demo li{padding-inline-start:.25rem;line-height:1.62;margin-bottom:1rem}
+.reaction-demo li::marker{color:var(--lavender);font-weight:700}
+.reaction-demo figure{margin:0 auto;max-width:238px}
+.reaction-demo img{width:100%;display:block;height:auto;border-radius:18px;border:1px solid var(--line)}
+.reaction-demo figcaption{text-align:center;line-height:1.46;margin-top:.65rem}
+.article .capture-limit{color:#e0dae9;border-inline-start:3px solid var(--lavender);padding-inline-start:1rem}
+@media(max-width:630px){.reaction-demo{grid-template-columns:1fr;gap:.4rem}.reaction-demo figure{max-width:min(230px,100%)}}

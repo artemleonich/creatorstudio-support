@@ -1,54 +1,27 @@
 # CreatorStudio
 
-> Free iPhone video editor for screen recordings, facecam commentary and lessons. iOS 26 or later.
+> Record your iPhone screen with your voice, add a facecam reaction and turn one recording into a lesson and a short clip.
 
-- [App Store](https://apps.apple.com/app/id6846382248)
-- [Sitemap](https://artemleonich.github.io/creatorstudio-support/sitemap.xml)
+Artem Leonov · 1.2.0 · Free · No watermark · No sign-up · iPhone · iOS 26+
+The CreatorStudio 1.2.0 interface is available in English, Russian and Traditional Chinese. Speech recognition needs a supported language. Subtitle translation may need a language pack.
+Recordings and edits stay on your iPhone. Sending a project through iCloud Drive creates a separate copy. Later edits do not sync automatically.
+iOS or the source app may block capture of protected video or audio. Echo cancellation may reduce echo from the speaker. It cannot remove echo already in the clip.
 
-## Preview of CreatorStudio 1.2.0 for iPhone
+## iPhone
 
-Version 1.1.0 supports English and Russian. The following instructions are for version 1.2.0, which adds Traditional Chinese.
-- [Caption size](https://artemleonich.github.io/creatorstudio-support/support/#caption-size) — In the editor, open Captions. Use − and + next to Caption size to choose a size from 70% to 150%. Reset returns it to 100%. The project saves this setting and uses it for MP4 exports.
-- [Moving projects between iPhones](https://artemleonich.github.io/creatorstudio-support/support/#project-transfer) — In Projects, open the project menu and choose Save Project Archive → Save a copy to Files. Choose iCloud Drive, use a new file name and wait for the upload to finish. On the other iPhone, go to Projects → Import Project → Choose Archive. Select the .creatorstudio file and tap Open Copy. The two projects are independent. Save another copy to transfer later edits.
+- [App Store · current availability and price](https://apps.apple.com/app/id6846382248)
+- [Screen recording & video reactions](https://artemleonich.github.io/creatorstudio-support/)
+- [Common questions](https://artemleonich.github.io/creatorstudio-support/#faq)
+- [Help with CreatorStudio](https://artemleonich.github.io/creatorstudio-support/support/)
+- [How do I record my iPhone screen with my voice?](https://artemleonich.github.io/creatorstudio-support/support/#record)
+- [How do I add my face and voice to an iPhone screen recording later?](https://artemleonich.github.io/creatorstudio-support/support/#reaction)
+- [How do I move an editable project to another iPhone?](https://artemleonich.github.io/creatorstudio-support/support/#project-transfer)
+- [Trim and join clips on iPhone](https://artemleonich.github.io/creatorstudio-support/edit/)
+- [Add captions and fix line breaks](https://artemleonich.github.io/creatorstudio-support/captions/)
+- [Export a lesson and a vertical clip](https://artemleonich.github.io/creatorstudio-support/export/)
+- [Privacy policy](https://artemleonich.github.io/creatorstudio-support/privacy/)
 
-## Product and support
+## Русский · 繁體中文
 
-- [English](https://artemleonich.github.io/creatorstudio-support/) — Record your iPhone screen with your voice, add a facecam reaction and turn one recording into a lesson and a short clip.
-  - [Help with CreatorStudio](https://artemleonich.github.io/creatorstudio-support/support/)
-  - [Privacy policy](https://artemleonich.github.io/creatorstudio-support/privacy/)
-- [Русский](https://artemleonich.github.io/creatorstudio-support/ru/) — Запишите экран iPhone с голосом и добавьте реакцию с камеры. Из одной записи сделайте полный урок и короткий ролик.
-  - [Помощь по CreatorStudio](https://artemleonich.github.io/creatorstudio-support/ru/support/)
-  - [Политика конфиденциальности](https://artemleonich.github.io/creatorstudio-support/ru/privacy/)
-- [Deutsch](https://artemleonich.github.io/creatorstudio-support/de/) — Nimm den iPhone-Bildschirm mit Ton auf, füge deine Kamerareaktion hinzu und erstelle ein Tutorial und einen kurzen Clip.
-  - [Hilfe zu CreatorStudio](https://artemleonich.github.io/creatorstudio-support/de/support/)
-  - [Datenschutzerklärung](https://artemleonich.github.io/creatorstudio-support/de/privacy/)
-- [Español](https://artemleonich.github.io/creatorstudio-support/es/) — Graba la pantalla del iPhone con tu voz y añade tu reacción con la cámara. Convierte una toma en una clase y un clip corto.
-  - [Ayuda de CreatorStudio](https://artemleonich.github.io/creatorstudio-support/es/support/)
-  - [Política de privacidad](https://artemleonich.github.io/creatorstudio-support/es/privacy/)
-- [Français](https://artemleonich.github.io/creatorstudio-support/fr/) — Enregistrez l’écran de votre iPhone avec votre voix, ajoutez votre réaction face caméra et montez un cours et un extrait court.
-  - [Aide de CreatorStudio](https://artemleonich.github.io/creatorstudio-support/fr/support/)
-  - [Politique de confidentialité](https://artemleonich.github.io/creatorstudio-support/fr/privacy/)
-- [Português](https://artemleonich.github.io/creatorstudio-support/pt/) — Grave a tela do iPhone com sua voz e adicione sua reação com a câmera. Transforme uma gravação em uma aula e um clipe curto.
-  - [Ajuda do CreatorStudio](https://artemleonich.github.io/creatorstudio-support/pt/support/)
-  - [Política de privacidade](https://artemleonich.github.io/creatorstudio-support/pt/privacy/)
-- [Italiano](https://artemleonich.github.io/creatorstudio-support/it/) — Registra lo schermo dell’iPhone con la voce e aggiungi la tua reazione con la fotocamera. Crea una lezione e una clip breve da una sola ripresa.
-  - [Aiuto per CreatorStudio](https://artemleonich.github.io/creatorstudio-support/it/support/)
-  - [Informativa sulla privacy](https://artemleonich.github.io/creatorstudio-support/it/privacy/)
-- [Nederlands](https://artemleonich.github.io/creatorstudio-support/nl/) — Neem je iPhone-scherm en je stem op. Voeg een reactie met de camera toe en maak van één opname een lesvideo en een korte clip.
-  - [Hulp bij CreatorStudio](https://artemleonich.github.io/creatorstudio-support/nl/support/)
-  - [Privacybeleid](https://artemleonich.github.io/creatorstudio-support/nl/privacy/)
-- [Polski](https://artemleonich.github.io/creatorstudio-support/pl/) — Nagraj ekran iPhone’a z głosem i dodaj reakcję z aparatu. Z jednego nagrania zmontuj lekcję i krótki film.
-  - [Pomoc do CreatorStudio](https://artemleonich.github.io/creatorstudio-support/pl/support/)
-  - [Polityka prywatności](https://artemleonich.github.io/creatorstudio-support/pl/privacy/)
-- [简体中文](https://artemleonich.github.io/creatorstudio-support/zh/) — 录制 iPhone 屏幕和旁白，再用摄像头添加你的反应。同一段素材即可制作完整课程和竖屏短视频。
-  - [CreatorStudio 使用帮助](https://artemleonich.github.io/creatorstudio-support/zh/support/)
-  - [隐私政策](https://artemleonich.github.io/creatorstudio-support/zh/privacy/)
-- [日本語](https://artemleonich.github.io/creatorstudio-support/ja/) — iPhoneの画面と声を収録し、カメラで撮ったリアクションを追加。1回の収録からレッスンとショート動画を作れます。
-  - [CreatorStudio の使い方](https://artemleonich.github.io/creatorstudio-support/ja/support/)
-  - [プライバシーポリシー](https://artemleonich.github.io/creatorstudio-support/ja/privacy/)
-- [한국어](https://artemleonich.github.io/creatorstudio-support/ko/) — iPhone 화면과 목소리를 녹화하고 카메라로 찍은 리액션을 추가하세요. 한 번의 녹화로 강의와 짧은 영상을 만드세요.
-  - [CreatorStudio 도움말](https://artemleonich.github.io/creatorstudio-support/ko/support/)
-  - [개인정보 처리방침](https://artemleonich.github.io/creatorstudio-support/ko/privacy/)
-- [繁體中文](https://artemleonich.github.io/creatorstudio-support/zh-hant/) — 錄下 iPhone 螢幕和旁白，再用相機加入你的反應。一次錄影就能製作完整教學和直式短片。
-  - [CreatorStudio 使用說明](https://artemleonich.github.io/creatorstudio-support/zh-hant/support/)
-  - [隱私權政策](https://artemleonich.github.io/creatorstudio-support/zh-hant/privacy/)
+- [Помощь по CreatorStudio](https://artemleonich.github.io/creatorstudio-support/ru/support/)
+- [CreatorStudio 使用說明](https://artemleonich.github.io/creatorstudio-support/zh-hant/support/)
